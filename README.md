@@ -128,9 +128,7 @@
 <h3 align="center">📫 Onde me encontrar</h3>
 
 <p align="center">
-  <a href="mailto:odilon123c@gmail.com">
-    <img src="https://img.shields.io/badge/Email-000?style=for-the-badge&logo=gmail&logoColor=white&labelColor=39FF14" alt="Email" />
-  </a>
+
   <a href="https://www.linkedin.com/in/odilon-de-campos-742a202a0/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=39FF14" alt="LinkedIn" />
   </a>
